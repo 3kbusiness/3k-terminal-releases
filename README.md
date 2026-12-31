@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/imagens/inicio.jpg" width="24%" alt="Espaços e agentes do PC no iPhone">
+  <img src="docs/imagens/inicio.jpg" width="24%" alt="Espaços e agentes do servidor no iPhone">
   <img src="docs/imagens/chat.jpg" width="24%" alt="Conversa com o Claude Code no iPhone">
   <img src="docs/imagens/terminal.jpg" width="24%" alt="Terminal ao vivo no iPhone">
   <img src="docs/imagens/revisao.jpg" width="24%" alt="Revisão das alterações do Git no iPhone">
@@ -29,16 +29,16 @@
 | Sistema | Instalador | Observação |
 |---|---|---|
 | **Windows** (64 bits) | [**3K-Terminal-Setup.exe**](https://github.com/3kbusiness/3k-terminal-releases/releases/latest/download/3K-Terminal-Setup.exe) | Atualiza sozinho |
-| **macOS** 12 ou mais novo | [Arquivo `.pkg` da versão 0.52.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v0.52.0/3K-Terminal-0.52.0-macOS.pkg) | App e acesso aos terminais do Mac |
-| **Ubuntu e Debian** (64 bits) | [Arquivo `.deb` da versão 0.49.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v0.49.0/3K-Terminal-0.49.0-linux-amd64.deb) | Versão mais recente para Linux |
-| **Fedora e openSUSE** (64 bits) | [Arquivo `.rpm` da versão 0.49.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v0.49.0/3K-Terminal-0.49.0-linux-x86_64.rpm) | Versão mais recente para Linux |
+| **macOS** 12 ou mais novo | [Arquivo `.pkg` da versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.0/3K-Terminal-1.0.0-macOS.pkg) | App e acesso aos terminais do Mac |
+| **Ubuntu e Debian** (64 bits) | [Arquivo `.deb` da versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.0/3K-Terminal-1.0.0-linux-amd64.deb) | App e acesso aos terminais do computador |
+| **Fedora e openSUSE** (64 bits) | [Arquivo `.rpm` da versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.0/3K-Terminal-1.0.0-linux-x86_64.rpm) | App e acesso aos terminais do computador |
 
 ### No aparelho que vai acessar
 
 | Aparelho | Onde baixar |
 |---|---|
 | **iPhone e iPad** (iOS 15 ou mais novo) | [App Store](https://apps.apple.com/br/app/3k-terminal/id6823224702) (Brasil) |
-| **Android** | [Arquivo `.apk` da versão 0.49.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v0.49.0/3K-Terminal-0.49.0-android.apk) |
+| **Android** | [Arquivo `.apk` da versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.0/3K-Terminal-1.0.0-android.apk) |
 | **Outro computador** | O mesmo instalador da tabela de cima |
 | **Navegador** | Nada a instalar: [veja como abrir](docs/conectar.md#pelo-navegador) |
 
@@ -55,19 +55,20 @@ O passo a passo de cada sistema está em [Instalar](docs/instalar.md).
 ## Como começar
 
 1. **Instale o [Tailscale](https://tailscale.com/download) nos dois aparelhos** e entre com a mesma conta. É ele que liga um ao outro com segurança, sem abrir portas no roteador.
-2. **Instale o 3K Terminal no computador** que tem os terminais. No Windows, deixe marcada a opção **Este PC pode ser controlado**.
-3. **Gere o QR code no computador.** No Windows: menu Iniciar → **Parear aparelho com este PC**. No Mac e no Linux: `3k-terminais parear`.
-4. **No outro aparelho**, abra o 3K Terminal, toque em **Adicionar PC** e leia o QR code.
+2. **Instale o 3K Terminal no computador** que tem os terminais e abra o app.
+3. **Escolha "Este computador é o servidor".** Aparece um QR code.
+4. **No celular**, abra o 3K Terminal, toque em **Ler o QR code** e aponte para a tela do computador.
 
 Pronto: os terminais do computador aparecem no aparelho. O passo a passo completo está em [Conectar um aparelho](docs/conectar.md).
 
-> **Só quer conhecer?** Abra o app e toque em **Ver demonstração**. Ele mostra um PC de exemplo, sem precisar de computador nem do Tailscale.
+> **Só quer conhecer?** Abra o app e toque em **Ver demonstração**. Ele mostra um servidor de exemplo, sem precisar de computador nem do Tailscale.
 
 ## O que dá para fazer
 
 - **Terminais ao vivo**, organizados em espaços e tabs, com histórico e divisão de tela. Fechar o app não fecha os terminais.
 - **Ver quem precisa de você.** O app mostra qual agente está trabalhando, qual terminou e qual espera uma resposta, e avisa no celular.
 - **Conversar com o Claude Code** num chat: perguntas viram botões, e dá para mandar fotos, arquivos e áudio.
+- **Deixar do seu jeito**: cores, o que aparece na caixa de mensagem e botões seus, com um toque para o que você mais pede.
 - **Revisar o que mudou** nos repositórios Git, linha a linha.
 - **Acompanhar o consumo** das contas do Claude.
 

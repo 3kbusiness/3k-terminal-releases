@@ -14,7 +14,7 @@
 
 Atualizar não apaga nada: espaços, configurações e aparelhos pareados continuam. No Windows, os terminais abertos também.
 
-Para o Windows parar de procurar versões, desligue **Procurar versões novas** em **Configurações → Ajustes do PC**.
+Para o Windows parar de procurar versões, desligue **Procurar versões novas** em **Configurações → Ajustes do servidor**.
 
 O que mudou em cada versão está na [página de versões](https://github.com/3kbusiness/3k-terminal-releases/releases).
 

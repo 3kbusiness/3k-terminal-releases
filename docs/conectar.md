@@ -10,19 +10,19 @@ Antes de começar, confira que o [3K Terminal está instalado](instalar.md) no c
 
 | Onde | Como |
 |---|---|
-| **Windows** | Menu Iniciar → **Parear aparelho com este PC** |
-| **macOS e Linux** | No terminal: `3k-terminais parear` |
-| **No app, com o PC já aberto** | **Aparelhos pareados** → **Parear aparelho** |
+| **Na primeira vez** | Abra o app e escolha **Este computador é o servidor** |
+| **Depois, no app** | Abra o servidor → **Aparelhos pareados** → **Parear aparelho** |
+| **Sem abrir o app** | No Windows: menu Iniciar → **Parear aparelho com este PC**. No Mac e no Linux: `3k-terminais parear` |
 
 Aparecem um QR code, um link e um código. Eles valem por **10 minutos** e servem para **um aparelho**.
 
 ## 2. Leia no outro aparelho
 
-- **Celular ou tablet:** no 3K Terminal, toque em **Adicionar PC** e leia o QR code.
-- **Outro computador:** copie o link e, no 3K Terminal, use **Adicionar PC** → **Colar link**.
-- **Sem câmera e sem link:** em **Adicionar PC**, digite o endereço do computador e o código.
+- **Celular ou tablet:** no 3K Terminal, toque em **Ler o QR code** (ou em **Adicionar servidor**, se já houver outro) e aponte para a tela.
+- **Outro computador:** copie o link e, no 3K Terminal, use **Adicionar servidor** e cole o link.
+- **Sem câmera e sem link:** em **Adicionar servidor**, digite o endereço do computador e o código.
 
-O computador entra na lista do app. Dá para adicionar quantos quiser.
+O computador entra na lista de servidores do app. Dá para adicionar quantos quiser.
 
 ## Pelo navegador
 
@@ -38,17 +38,17 @@ O jeito mais fácil é rodar o pareamento no computador: a linha **Navegador** m
 
 Perdeu o celular ou trocou de computador? Tire o acesso:
 
-- **No app:** abra o PC → **Aparelhos pareados** → **Revogar**.
+- **No app:** abra o servidor → **Aparelhos pareados** → **Revogar**.
 - **No computador:** `3k-terminais dispositivos` mostra a lista e `3k-terminais revogar <id>` tira o aparelho.
 
-O acesso cai na hora. **Remover** o PC da lista do app só faz o app esquecer o PC; para tirar o acesso, revogue.
+O acesso cai na hora. **Remover** o servidor da lista só faz o app esquecer dele; para tirar o acesso, revogue.
 
 ## Dar acesso a outra pessoa
 
 De fábrica, só entra quem usa a mesma conta do Tailscale que o computador. Para liberar outra pessoa:
 
 1. Ela precisa estar na sua rede do Tailscale.
-2. No app, abra **Configurações → Ajustes do PC → Quem pode entrar** e escreva o login dela no Tailscale.
+2. No app, abra **Configurações → Ajustes do servidor → Quem pode entrar** e escreva o login dela no Tailscale.
 3. Pareie o aparelho dela, como acima.
 
 Quem entra usa os terminais como se fosse você. Libere só para pessoas de confiança.

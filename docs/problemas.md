@@ -16,7 +16,7 @@ Confira nesta ordem:
 
 1. **O computador está ligado?** Suspenso ou desligado, ele não responde.
 2. **O Tailscale está ligado nos dois**, com a mesma conta? No celular, outra VPN ativa costuma desligar o Tailscale.
-3. **O computador foi preparado para ser acessado?** No Windows, o instalador precisa ter sido usado com **Este PC pode ser controlado**. No Mac, com o arquivo `.pkg`, e não o `.dmg`. Se não foi, instale de novo com a opção certa.
+3. **O computador foi preparado para ser acessado?** Abra o app nele e veja se está como servidor: em **Adicionar servidor**, a opção de usar este computador só aparece se ele ainda não for um. Se você instalou só o app, instale o completo (no Windows, **App e terminais**; no Mac, o arquivo `.pkg`).
 4. **Está tudo no ar?** No Windows: menu Iniciar → **Status do agente**. No Mac e no Linux: `3k-terminais status`.
 5. Se algo aparecer com problema, use o [reparo](#reparar).
 

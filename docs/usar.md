@@ -15,7 +15,7 @@
 
 - Um **espaço** é um projeto ou assunto. Dentro dele ficam as **tabs**, e cada tab pode ser dividida em vários terminais.
 - Os terminais rodam no computador. Fechar o app ou perder a internet no celular não interrompe nada.
-- Reiniciou o computador? Os espaços, as tabs e as pastas voltam, com terminais novos.
+- Reiniciou o computador? Os espaços, as tabs e as pastas voltam, com terminais novos, e as conversas do Claude Code são retomadas.
 - O menu **…** de cada terminal divide a tela, renomeia e fecha.
 - **Ir para…** (a lupa) acha qualquer espaço, tab ou terminal pelo nome, pela pasta ou pelo agente.
 
@@ -39,8 +39,18 @@ O terminal do Claude Code pode ser visto como conversa. O botão no topo do term
 - Perguntas e pedidos de permissão viram botões.
 - Fotos e arquivos entram pelo **+** da caixa de mensagem. No computador, também dá para colar ou arrastar.
 - Digite **/** para ver os comandos.
-- Toque numa ferramenta para ver o comando e a saída.
-- A aparência da caixa e as respostas rápidas do celular mudam em **Configurações**.
+- As linhas que saíram e as que entraram aparecem em vermelho e verde. Toque numa ferramenta para ver o comando, a saída e os arquivos por inteiro.
+- As respostas rápidas do celular mudam em **Configurações → Chat**.
+
+### A caixa de mensagem do seu jeito
+
+Em **Configurações → Aparência → Caixa de mensagem**, você escolhe:
+
+- **O que aparece** na linha de baixo (modelo, branch, contexto, consumo e outros), de que lado e o que vai também para o celular.
+- **Botões seus:** um toque manda uma mensagem ou um comando ao Claude, põe um texto na caixa ou abre um link. O que não couber na caixa fica no **+**.
+- **As cores** de cada modo de permissão.
+
+Cada aparelho guarda a própria escolha.
 
 ## Avisos
 
