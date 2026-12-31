@@ -9,7 +9,7 @@
 | **Windows** | O computador procura sozinho, e o app mostra **Atualizar** |
 | **macOS e Linux** | Baixe o instalador novo e instale por cima |
 | **iPhone e iPad** | Pela App Store |
-| **Android** | Baixe o `.apk` novo e instale por cima |
+| **Android** | Baixe o `.apk` novo e instale por cima. Se aparecer "App não instalado", desinstale a versão antiga, instale a nova e conecte de novo |
 | **Navegador** | Junto com o computador que você acessa |
 
 Atualizar não apaga nada: espaços, configurações e aparelhos pareados continuam. No Windows, os terminais abertos também.
