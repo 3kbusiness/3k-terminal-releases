@@ -4,24 +4,25 @@
 
 - [Espaços, tabs e terminais](#espaços-tabs-e-terminais)
 - [Agentes de IA](#agentes-de-ia)
-- [Chat com o Claude Code](#chat-com-o-claude-code)
+- [Chat com os agentes](#chat-com-os-agentes)
 - [Avisos](#avisos)
 - [Revisar alterações](#revisar-alterações)
 - [Áudio vira texto](#áudio-vira-texto)
 - [Telegram e WhatsApp](#telegram-e-whatsapp)
+- [Arquivo de configuração](#arquivo-de-configuração)
 - [Atalhos de teclado](#atalhos-de-teclado)
 
 ## Espaços, tabs e terminais
 
 - Um **espaço** é um projeto ou assunto. Dentro dele ficam as **tabs**, e cada tab pode ser dividida em vários terminais.
 - Os terminais rodam no computador. Fechar o app ou perder a internet no celular não interrompe nada.
-- Reiniciou o computador? Os espaços, as tabs e as pastas voltam, com terminais novos, e as conversas do Claude Code são retomadas.
+- Reiniciou o computador? Os espaços, as tabs e as pastas voltam, com terminais novos, e as conversas do Claude Code e do Codex são retomadas.
 - O menu **…** de cada terminal divide a tela, renomeia e fecha.
 - **Ir para…** (a lupa) acha qualquer espaço, tab ou terminal pelo nome, pela pasta ou pelo agente.
 
 ## Agentes de IA
 
-O 3K Terminal reconhece agentes como Claude Code, Codex e Gemini e mostra a situação de cada um:
+O 3K Terminal reconhece agentes como Claude Code, Codex, OpenCode e Gemini e mostra a situação de cada um:
 
 | Situação | O que quer dizer |
 |---|---|
@@ -32,13 +33,17 @@ O 3K Terminal reconhece agentes como Claude Code, Codex e Gemini e mostra a situ
 
 No celular, a tela **Início** mostra primeiro quem precisa de você. Um agente do Claude parado pode ir para **standby**, no menu **…**: ele libera a memória do computador, e **Retomar** traz a conversa de volta.
 
-## Chat com o Claude Code
+O **Novo agente** mostra o que está instalado no servidor. Em **Configurações → Agentes**, crie os seus, com nome e comando próprios.
 
-O terminal do Claude Code pode ser visto como conversa. O botão no topo do terminal alterna entre chat e terminal.
+## Chat com os agentes
+
+O terminal do Claude Code, do Codex e do OpenCode (versão 2) pode ser visto como conversa. O botão no topo do terminal alterna entre chat e terminal.
 
 - Perguntas e pedidos de permissão viram botões.
 - Fotos e arquivos entram pelo **+** da caixa de mensagem. No computador, também dá para colar ou arrastar.
 - Digite **/** para ver os comandos.
+- No Codex e no OpenCode, toque no **modelo** para trocar. A estrela deixa os seus no topo da lista. No Codex, é preciso a versão 0.164 ou mais nova.
+- O plano aparece como um documento e diz se está esperando você, aprovado ou não aprovado.
 - As linhas que saíram e as que entraram aparecem em vermelho e verde. Toque numa ferramenta para ver o comando, a saída e os arquivos por inteiro.
 - As respostas rápidas do celular mudam em **Configurações → Chat**.
 
@@ -47,7 +52,7 @@ O terminal do Claude Code pode ser visto como conversa. O botão no topo do term
 Em **Configurações → Aparência → Caixa de mensagem**, você escolhe:
 
 - **O que aparece** na linha de baixo (modelo, branch, contexto, consumo e outros), de que lado e o que vai também para o celular.
-- **Botões seus:** um toque manda uma mensagem ou um comando ao Claude, põe um texto na caixa ou abre um link. O que não couber na caixa fica no **+**.
+- **Botões seus:** um toque manda uma mensagem ou um comando ao agente, põe um texto na caixa ou abre um link. O que não couber na caixa fica no **+**.
 - **As cores** de cada modo de permissão.
 
 Cada aparelho guarda a própria escolha.
@@ -69,6 +74,10 @@ O microfone da caixa de mensagem transcreve o que você fala, e você confere an
 ## Telegram e WhatsApp
 
 Em **Configurações → Integrações**, ligue o computador ao Telegram ou ao WhatsApp para conversar com os agentes por lá. O **?** de cada tela explica o que é preciso.
+
+## Arquivo de configuração
+
+Agentes, aparência, cores, fonte, chat, avisos e atalhos também podem ser mudados num arquivo só, o `config.json` do servidor, com a explicação de cada opção. Abra em **Configurações → Arquivo de configuração**. Salvou, vale na hora; se algo ficar errado, o app diz a linha e mantém o que estava antes.
 
 ## Atalhos de teclado
 

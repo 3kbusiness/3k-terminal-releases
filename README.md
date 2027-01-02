@@ -29,16 +29,16 @@
 | Sistema | Instalador | Observação |
 |---|---|---|
 | **Windows** (64 bits) | [**3K-Terminal-Setup.exe**](https://github.com/3kbusiness/3k-terminal-releases/releases/latest/download/3K-Terminal-Setup.exe) | Atualiza sozinho |
-| **macOS** 12 ou mais novo | [Arquivo `.pkg` da versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.0/3K-Terminal-1.0.0-macOS.pkg) | App e acesso aos terminais do Mac |
-| **Ubuntu e Debian** (64 bits) | [Arquivo `.deb` da versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.0/3K-Terminal-1.0.0-linux-amd64.deb) | App e acesso aos terminais do computador |
-| **Fedora e openSUSE** (64 bits) | [Arquivo `.rpm` da versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.0/3K-Terminal-1.0.0-linux-x86_64.rpm) | App e acesso aos terminais do computador |
+| **macOS** 12 ou mais novo | [Arquivo `.pkg` da versão 1.0.1](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.1/3K-Terminal-1.0.1-macOS.pkg) | App e acesso aos terminais do Mac |
+| **Ubuntu e Debian** (64 bits) | [Arquivo `.deb` da versão 1.0.1](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.1/3K-Terminal-1.0.1-linux-amd64.deb) | App e acesso aos terminais do computador |
+| **Fedora e openSUSE** (64 bits) | [Arquivo `.rpm` da versão 1.0.1](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.1/3K-Terminal-1.0.1-linux-x86_64.rpm) | App e acesso aos terminais do computador |
 
 ### No aparelho que vai acessar
 
 | Aparelho | Onde baixar |
 |---|---|
 | **iPhone e iPad** (iOS 15 ou mais novo) | [App Store](https://apps.apple.com/br/app/3k-terminal/id6823224702) (Brasil) |
-| **Android** | [Arquivo `.apk` da versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.0/3K-Terminal-1.0.0-android.apk) |
+| **Android** | [Arquivo `.apk` da versão 1.0.1](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.1/3K-Terminal-1.0.1-android.apk) |
 | **Outro computador** | O mesmo instalador da tabela de cima |
 | **Navegador** | Nada a instalar: [veja como abrir](docs/conectar.md#pelo-navegador) |
 
@@ -67,8 +67,9 @@ Pronto: os terminais do computador aparecem no aparelho. O passo a passo complet
 
 - **Terminais ao vivo**, organizados em espaços e tabs, com histórico e divisão de tela. Fechar o app não fecha os terminais.
 - **Ver quem precisa de você.** O app mostra qual agente está trabalhando, qual terminou e qual espera uma resposta, e avisa no celular.
-- **Conversar com o Claude Code** num chat: perguntas viram botões, e dá para mandar fotos, arquivos e áudio.
-- **Deixar do seu jeito**: cores, o que aparece na caixa de mensagem e botões seus, com um toque para o que você mais pede.
+- **Conversar com o Claude Code, o Codex e o OpenCode** num chat: perguntas viram botões, e dá para mandar fotos, arquivos e áudio.
+- **Criar os seus agentes**, com o seu comando, e trocar o modelo do Codex e do OpenCode pelo chat.
+- **Deixar do seu jeito**: cores, o que aparece na caixa de mensagem e botões seus, pelas telas ou num arquivo de configuração só.
 - **Revisar o que mudou** nos repositórios Git, linha a linha.
 - **Acompanhar o consumo** das contas do Claude.
 

@@ -50,14 +50,14 @@ Com o `.pkg`, o comando `3k-terminais` também fica disponível no Terminal.
 
 ## Linux
 
-Baixe o pacote do seu sistema na [versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/tag/v1.0.0) e, na pasta do arquivo, rode:
+Baixe o pacote do seu sistema na [versão 1.0.1](https://github.com/3kbusiness/3k-terminal-releases/releases/tag/v1.0.1) e, na pasta do arquivo, rode:
 
 ```bash
 # Ubuntu e Debian
-sudo apt install ./3K-Terminal-1.0.0-linux-amd64.deb
+sudo apt install ./3K-Terminal-1.0.1-linux-amd64.deb
 
 # Fedora
-sudo dnf install ./3K-Terminal-1.0.0-linux-x86_64.rpm
+sudo dnf install ./3K-Terminal-1.0.1-linux-x86_64.rpm
 ```
 
 Libere, uma vez, o certificado do Tailscale para o seu usuário:
@@ -89,7 +89,7 @@ Baixe na [App Store](https://apps.apple.com/br/app/3k-terminal/id6823224702). Pr
 
 ## Android
 
-1. No celular, baixe o [`.apk` da versão 1.0.0](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.0/3K-Terminal-1.0.0-android.apk).
+1. No celular, baixe o [`.apk` da versão 1.0.1](https://github.com/3kbusiness/3k-terminal-releases/releases/download/v1.0.1/3K-Terminal-1.0.1-android.apk).
 2. Abra o arquivo. O Android pede permissão para instalar apps dessa fonte: permita para o navegador que você usou.
 
 ---
